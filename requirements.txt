@@ -1,0 +1,4 @@
+# Sin dependencias obligatorias (stdlib: csv, sqlite3, argparse).
+# Opcional, solo para Parquet:
+# pyarrow
+# pandas
